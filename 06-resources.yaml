@@ -9,7 +9,7 @@ spec:
      resources:
        requests: #soft limit
         cpu: "100m" #1000m is 1cpu
-        memory: "128mi" 
+        memory: "128Mi" 
        limits: #Hard limit
         cpu: "150m"
-        meomry: "256mi"  
+        meomry: "256Mi"  
