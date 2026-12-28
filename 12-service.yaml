@@ -3,17 +3,20 @@ kind: Service
 metadata:
   name: nginx
   labels: 
+  #service
    project: roboshop
    environment: dev
 spec:
+#service uses the below labels to select the pods
   selector:
     project: roboshop
     tier: frontend
     component: frontend
   ports:
+  #service port
     - protocol: TCP
-      port: 80
-      targetPort: 80
+      port: 80  #service port
+      targetPort: 80 #container port
 
 ---
 
